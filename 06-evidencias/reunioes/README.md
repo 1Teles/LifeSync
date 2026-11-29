@@ -1,55 +1,42 @@
-Registros de Reuniões — LifeSync
+🗂️ Registros de Reuniões — LifeSync1. ObjetivoEste diretório centraliza as atas e os registros formais das reuniões realizadas pela equipe acadêmica durante o desenvolvimento do projeto interdisciplinar LifeSync.O histórico documentado serve como evidência de acompanhamento, alinhamento estratégico, tomada de decisões e gestão de tarefas ao longo do ciclo de vida do projeto.2. Índice de Atas RegistradasDataArquivoTipo de ReuniãoFoco Principal10/11/202610-11-2026.mdAcompanhamentoRevisão de pendências e atualização documental12/11/202612-11-2026.mdAlinhamentoDistribuição de tarefas e status do cronograma23/11/202623-11-2026.mdRevisão e AjustesValidação de entregas e planejamento da reta final27/11/202627-11-2026.mdReunião FinalDivisão de responsabilidades para produção do vídeo3. Padrão de Nomenclatura e EstruturaPara manter a organização e facilitar a rastreabilidade no GitHub, todos os novos arquivos desta pasta devem seguir o padrão de nomenclatura baseado na data do encontro:Formato do arquivo: DD-MM-AAAA.md (exemplo: 30-11-2026.md)Informações Obrigatórias por AtaCada registro deverá conter, sempre que aplicável:Metadados: Projeto, data, horário (opcional) e tipo da reunião.Pauta e Atividades: Tópicos discutidos e revisões efetuadas.Decisões Tomadas: Deliberações acordadas pela equipe.Plano de Ação: Tarefas definidas com seus respectivos responsáveis e prazos.Pendências: Pontos em aberto para acompanhamento no encontro seguinte.Participantes: Lista dos integrantes presentes (em ordem alfabética).4. Modelo Padrão de Ata (Template)Utilize a estrutura abaixo ao criar um novo registro de reunião:# 📝 Ata de Reunião — [DD/MM/AAAA]
 
-Objetivo
+* **Projeto:** LifeSync
+* **Data:** [DD/MM/AAAA]
+* **Horário:** [HH:MM às HH:MM] *(opcional)*
+* **Tipo:** [Ex.: Alinhamento / Revisão / Planejamento]
 
-Registrar as reuniões da equipe durante o desenvolvimento do projeto acadêmico LifeSync.
+---
 
-Informações a registrar
+## 📌 Pauta e Assuntos Discutidos
 
-Cada ata deverá conter, quando aplicável:
+* [Assunto ou tópico discutido 1]
+* [Assunto ou tópico discutido 2]
 
-Data e horário da reunião.
+---
 
-Participantes presentes.
+## ✅ Decisões Tomadas
 
-Pauta discutida.
+* [Decisão acordada pela equipe 1]
+* [Decisão acordada pela equipe 2]
 
-Decisões tomadas.
+---
 
-Tarefas definidas e respectivos responsáveis.
+## 📋 Tarefas Definidas e Responsáveis
 
-Pendências para a próxima reunião.
+| Tarefa / Entrega | Responsável(is) | Prazo |
+| :--- | :--- | :--- |
+| [Descrição da atividade] | [Nome(s)] | [DD/MM/AAAA] |
 
-Modelo de registro
+---
 
-Reunião — [data]
+## ⏳ Pendências para a Próxima Reunião
 
-Participantes: [nomes dos participantes]
+* [Pendência ou ponto de atenção a ser retomado]
 
-Pauta:
+---
 
-[Assunto 1]
+## 👥 Participantes
 
-[Assunto 2]
-
-Decisões tomadas:
-
-[Decisão registrada]
-
-Tarefas e responsáveis:
-
-[Tarefa] — [Responsável]
-
-Pendências:
-
-[Pendência ou atividade para a próxima reunião]
-
-Orientações
-
-Os registros devem refletir reuniões e decisões que realmente ocorreram. Não preencher atas fictícias como se fossem reuniões realizadas.
-
-Evitar publicar dados pessoais desnecessários.
-
-Status
-
-Pasta preparada para receber as atas e os registros reais das reuniões da equipe.
+* [Integrante 1]
+* [Integrante 2]
+5. Diretrizes de Governança e PrivacidadeVeracidade dos Registros: As atas devem refletir exclusivamente encontros e deliberações que realmente ocorreram. Não devem ser criados registros fictícios.Segurança e LGPD: Evite publicar dados pessoais sensíveis dos integrantes (como CPF, telefone, endereço ou e-mail pessoal) nos documentos públicos do repositório.Versionamento: Após a reunião, o arquivo deve ser revisado e enviado ao repositório via commit padronizado.6. Status do DiretórioStatus: 🟢 Ativo e atualizadoEstrutura configurada e alimentada com as atas oficiais do projeto LifeSync.
