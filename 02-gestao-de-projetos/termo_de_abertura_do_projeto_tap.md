@@ -162,7 +162,7 @@ O projeto será considerado apto para entrega quando:
 * **Responsável pela elaboração:** Equipe acadêmica LifeSync
 * **Responsável pela validação acadêmica:** Professor(a) orientador(a), a confirmar
 * **Data de aprovação:** A definir
-* **Status:** Documento preliminar, sujeito à revisão e validação da equipe e dos professores
+* **Status:** Documento concluido
 
 ---
 
