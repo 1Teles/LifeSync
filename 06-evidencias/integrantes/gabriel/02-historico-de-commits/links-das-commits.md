@@ -1,13 +1,4 @@
-a1a5541
-
-
-
-f50a024
-
-
-
-a2f824f
-
-
-
-0079569
+- [Commit 1](https://github.com/ViniciusTeles/LifeSync/commit/a1a5541ca90578225bc44930f039567d7f4618a1)
+- [Commit 2](https://github.com/ViniciusTeles/LifeSync/commit/f50a0241f1df2de039908d350fe1cc3dc31630db)
+- [Commit 3](https://github.com/ViniciusTeles/LifeSync/commit/a2f824f3d598f7371ab7c9c7aced04ebf3e6a754)
+- [Commit 4](https://github.com/ViniciusTeles/LifeSync/commit/0079569cdfd91a121da6db7749f28c432cb0fecc)
