@@ -1,3 +1,0 @@
-# Análise dos resultados
-## Modelo de minimização:
-O modelo encontrou uma combinação de atividades que atende às metas estimadas com custo semanal mínimo de R$ 75,18, utilizando aproximadamente 35,5 das 40 horas disponíveis. A solução priorizou alternativas consideradas mais econômicas ou eficientes, como caminhada ao ar livre, planilha financeira e lazer em casa. Na variante que minimiza o tempo, com orçamento de R$ 120, o cenário com opção de aplicativo levou cerca de 28,4 horas, enquanto o cenário sem essa opção levou 31,7 horas. A diferença estimada é de aproximadamente 3,2 horas por semana. Esses resultados dependem dos custos, eficiências e metas definidos pelo grupo; são simulações do modelo, não resultados observados com usuários.
