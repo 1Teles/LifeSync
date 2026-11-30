@@ -1,1 +1,6 @@
-
+- [Commit 1](https://github.com/ViniciusTeles/LifeSync/commit/c10751f57b308167dc126a372915ca859e824277)
+- [Commit 2](https://github.com/ViniciusTeles/LifeSync/commit/309afb114c858d7103162591c1fbdfffd7e201f3)
+- [Commit 3](https://github.com/ViniciusTeles/LifeSync/commit/9bfab9012b418be46a1337ab59f95f00d5561f9e)
+- [Commit 4](https://github.com/ViniciusTeles/LifeSync/commit/3c2593ab33bb6da34f57d559e84d846e74a999de)
+- [Commit 5](https://github.com/ViniciusTeles/LifeSync/commit/795f3e27e496fb504cbadf9877df87fb2649ccd8)
+- [Commit 6](https://github.com/ViniciusTeles/LifeSync/commit/387de02deaff8377271edb7e62e7414ffb18faa4)
